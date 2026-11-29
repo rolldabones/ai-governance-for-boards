@@ -4,7 +4,7 @@
 CEO, GRC Solutions Korea
 [www.grcskorea.com](http://www.grcskorea.com)
 
-Version 1.8.6 | 26 November 2026 | License: CC BY-NC-SA 4.0
+Version 1.8.7 | 29 November 2026 | License: CC BY-NC-SA 4.0
 
 *This masthead gives the repository version in which this file last changed; the current repository version is in the [README](README.md).*
 
@@ -54,7 +54,7 @@ An AI system passes the Slow AI standard when the organization can answer yes to
 
 #### Why boards should care
 
-The three tests are not aspiration. They are converging into law. The EU AI Act requires logging, technical documentation, human oversight and post-market monitoring for high-risk systems. Korea's AI Framework Act requires AI business operators (인공지능사업자) to retain the documents for high-impact AI measures for five years (Enforcement Decree Art. 27(2)). Vietnam's AI Law requires risk classification before a system is put into operation and mandates human oversight of important decisions. Australian regulators have told directors their duty of care extends to the adoption, deployment and use of AI. In the US, transparency and documentation duties are accumulating state by state. An organization built to the Slow AI standard is, by construction, most of the way to compliance in every jurisdiction covered in this handbook. An organization built for speed alone must retrofit governance under enforcement pressure, which is the most expensive way to build it.
+The three tests are not aspiration. They are converging into law. The EU AI Act requires logging, technical documentation, human oversight and post-market monitoring for high-risk systems. Korea's AI Framework Act requires AI business operators (인공지능사업자) that provide high-impact AI, or products or services using it, to retain documentary evidence of the Article 34(1) measures for five years (Enforcement Decree Art. 27(2)). Vietnam's AI Law requires risk classification before a system is put into operation and mandates human oversight of important decisions. Australian regulators have told directors their duty of care extends to the adoption, deployment and use of AI. In the US, transparency and documentation duties are accumulating state by state. An organization built to the Slow AI standard is, by construction, most of the way to compliance in every jurisdiction covered in this handbook. An organization built for speed alone must retrofit governance under enforcement pressure, which is the most expensive way to build it.
 
 There is also a commercial argument. Reversibility preserves optionality. An organization that can exit a vendor, roll back a model or suspend an agent negotiates from strength, adapts when the technology shifts and avoids the concentration risk of dependence on a single provider it cannot leave. Fast adopters who cannot reverse are not ahead; they are committed.
 

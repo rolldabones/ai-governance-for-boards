@@ -1,5 +1,15 @@
 # Changelog
 
+## v1.8.7 (29 November 2026)
+
+Patch release: the Korea retention duty corrected in scope and citation. Sunday checker item 1 of 29 November 2026, worked on Michael Paik's instruction of that day. Prepared with Claude, approved by Michael Paik.
+
+- **`05-jurisdictions/korea.md`, Cross-cutting obligations: struck.** The sentence "Operators must retain documentation of risk management, explanation protocols and user protection measures for five years", pinpointed to Act Art. 36(1) and Enforcement Decree Art. 29(1) and (2), overstated the duty and cited the domestic-agent provisions. It now reads "Operators providing high-impact AI or products or services using it must retain documentary evidence of the Article 34(1) measures for five years (Enforcement Decree Article 27(2))", tagged Binding law, pinpoint Act Art. 34(1) and Decree Art. 27(2), as at 29 November 2026 (KST). Both provisions were read in Korean at law.go.kr on 29 November 2026: Decree Art. 27(2) as consolidated at Presidential Decree No. 36580, in force 20 August 2026, and Act Art. 34(1) at Act No. 21311. The Art. 36(1) and Art. 29(1) and (2) pinpoint now follows the domestic-agent sentence it supports, with its date of 20 October 2026 unchanged and not re-verified. A dated amendment note records the change and the status line names it.
+- **`handbook.md`, the three tests (survivor, `HANDBOOK.md` §6 rule 3):** the Korea sentence carries the same scope, operators that provide high-impact AI or products or services using it, and the same object, documentary evidence of the Article 34(1) measures. Its citation, Decree Art. 27(2), was already correct.
+- **`CURRENCY.md` to v1.7.6:** rows KR-1 and KR-2 record the reads of 29 November 2026; no next-check date moves.
+- Searched and left unchanged: `comparison.md` cites Act Art. 36(1) and Decree Art. 29(1) for the domestic agent only, which is correct; `korea.md` Doctrine mapping and `06-best-practices/global-best-practices.md` name the five-year retention without restating its scope. The book, the Master Reference, the Primer and `appendices/references.md` carry no retention claim.
+- README, `handbook.md` and `CITATION.cff` to v1.8.7. No file is added, removed, renamed or moved.
+
 ## v1.8.6 (26 November 2026)
 
 Patch release: the Australia and Vietnam guides are frozen as dated guides. On Michael Paik's rulings of 26 November 2026, recorded in DISPOSITION.md in the profile repository: thirteen repositories of the account were archived that day as dated editions. Prepared with Claude, approved by Michael Paik.
