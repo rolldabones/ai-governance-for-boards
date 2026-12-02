@@ -8,11 +8,11 @@ Element questions for strategy, accountability, controls, culture and value live
 
 1. What will we not use AI for, regardless of return? (Doctrine: values answer the lawful-but-unwise cases.)
 
-   Detects: red flag 3, *No AI-specific risk appetite*.
+   Detects: red flag 3, *Appetite unstated*.
 
 2. What did the baseline inventory show about how AI and data are actually used today, and what did it change in the plan?
 
-   Detects: red flag 14, *No data stocktake*.
+   Detects: red flag 14, *The data is unknown*.
 
 ## Accountability and structure
 
@@ -22,7 +22,7 @@ Element questions for strategy, accountability, controls, culture and value live
 
 4. When did an AI issue last escalate to this board, and was that because escalation works or because nothing has surfaced?
 
-   Detects: red flag 8, *Escalation failure*.
+   Detects: red flag 8, *Bad news travels slowly*.
 
 ## Risk and controls
 
@@ -32,7 +32,7 @@ Element questions for strategy, accountability, controls, culture and value live
 
 6. Which systems currently in production could we not explain to a regulator or an affected person tomorrow, and what is the remediation plan for each?
 
-   Detects: red flag 5, *Ad hoc adoption*.
+   Detects: red flag 5, *Adoption without a gate*.
 
 7. When was our AI incident response last exercised, who owns it and on what evidence does management rate it? (Doctrine: Final Liability; the power to intervene.)
 
@@ -44,7 +44,7 @@ Element questions for strategy, accountability, controls, culture and value live
 
 8. What sanctioned AI tools do staff have, what does monitoring show about unsanctioned use and what does training cover?
 
-   Detects: red flag 15, *Untrained workforce*.
+   Detects: red flag 15, *Users untrained*.
 
 ## Value and returns
 
@@ -64,7 +64,7 @@ Element questions for strategy, accountability, controls, culture and value live
 
 12. Does our use of AI in governance blur lines of accountability or undermine confidence in management, and would we know?
 
-   Detects: red flag 6, *Unattributable governance*.
+   Detects: red flag 6, *No name at the top*.
 
 ## Jurisdiction triggers
 
