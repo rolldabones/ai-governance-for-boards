@@ -1,5 +1,16 @@
 # Changelog
 
+## v1.9.0 (6 December 2026)
+
+Minor release: the federal enforcement layer of the US guide, and register entries from the monthly sweep. On Michael Paik's rulings of 6 December 2026 (KST), which reopen the Maintained tier for this addition. Shipped with the monthly sweep, run on Sunday 6 December 2026, one day early on his ruling. Prepared with Claude, approved by Michael Paik.
+
+- **`05-jurisdictions/us.md`:** a new subsection, *Federal enforcement: how a prosecutor will judge the program*, after *Regulatory approach*: the terminology of Executive Order 14434; the White House Accord of 29 September 2026, a voluntary commitment; the Department of Justice task force of 13 October 2026; and the Attorney General's memorandum of 3 December 2026, read as seven points and four board tests (authority, reconstruction, restriction, incentives). Status line and a dated amendment note. Each source is cited as read on 6 December 2026 (KST) in the session that drafted the subsection.
+- **`06-best-practices/board-questions.md`:** new question 17 under Jurisdiction triggers, the four tests as one question; the Australia question is renumbered 18.
+- **`CURRENCY.md` to v1.9.0:** new rows US-12 to US-16, each with its next check in the quarterly batch of 15 January 2027. US-11 (Illinois BIPA) stays Unknown: the Illinois General Assembly site did not load on 6 December 2026, and its next check moves to 15 January 2027. KR-1 and KR-2 record the read of 29 November 2026 at law.go.kr.
+- **`05-jurisdictions/korea.md`:** the domestic-agent sentence is re-dated to 29 November 2026, the day Act Art. 36(1) and Art. 43(1)(3) and Decree Art. 29(1) and (2) were re-read; one sentence names Act No. 22076 of 20 October 2026, in force 21 April 2027, with its scope (Article 15(4) to (6)). No statement of the law in force changes.
+- Not changed: row US-3. On 6 December 2026 the Attorney General's rulemaking page still showed the opinion as requested and CourtListener showed no entry after ECF No. 28; the Secretary of State's eDocket did not load (HTTP 500), so the filing state is Unknown for that day and the check of 15 December 2026 stands.
+- README, `handbook.md` and `CITATION.cff` to v1.9.0. No file is added, removed, renamed or moved.
+
 ## v1.8.8 (2 December 2026)
 
 Patch release: the dated watch EU-1, the Colorado rules as adopted, the Q12 labels and the register rows for the-ungoverned-channel. Calendar entry of 3 December 2026, worked on 2 December 2026 at Michael Paik's request, on his rulings of 26 November and 1 December 2026. Prepared with Claude, approved by Michael Paik.

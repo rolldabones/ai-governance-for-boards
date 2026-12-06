@@ -84,7 +84,11 @@ Element questions for strategy, accountability, controls, culture and value live
 
    Detects: no paired flag.
 
-17. In Australia, are we ready for the December 2026 automated decision-making privacy disclosures, and is our program aligned to the six essential practices?
+17. In the US, if a federal prosecutor asked tomorrow, could management show what each material AI system is authorized to do, reconstruct what it and our people did, show that its authority can be restricted or switched off and show that our incentives reward lawful use rather than bypassed controls?
+
+   Detects: no paired flag.
+
+18. In Australia, are we ready for the December 2026 automated decision-making privacy disclosures, and is our program aligned to the six essential practices?
 
    Detects: no paired flag.
 
