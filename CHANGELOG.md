@@ -1,5 +1,13 @@
 # Changelog
 
+## v1.9.1 (12 December 2026)
+
+Patch release: the dated watch US-3, run early because its trigger was met (the Attorney General's opinion on the Colorado rules issued on 9 December 2026). Calendar entry of 15 December 2026, worked on 12 December 2026 at Michael Paik's direction.
+
+- **`CURRENCY.md` to v1.9.1, rows US-2 and US-3:** the Secretary of State's eDocket record (tracking number 2026-00360), read 12 December 2026, shows the Attorney General's opinion of 9 December 2026, Colorado Register publication on 25 December 2026 and an effective date of 14 January 2027. The docket of *X.AI LLC v. Weiser*, read on PacerMonitor (last updated 12 December 2026), shows no motion for a preliminary injunction and no amended complaint; the latest entry, ECF No. 30 of 10 December 2026, reassigns the case to Chief Judge Regina M. Rodriguez. One correction of a docket number: the reads of 26 November and 2 December 2026 called ECF No. 28 the latest entry, following CourtListener's numbering; on PacerMonitor's numbering the latest entry then was No. 29, the order of 16 November 2026 granting the motion to withdraw (No. 28). US-3's next check moves to 18 December 2026, then 2 January 2027 with US-2.
+- **`05-jurisdictions/us.md`:** an amendment note of 12 December 2026; the stay paragraph and *The rules, as adopted* record the same reads, and the counsel note gives all three dates the 28 days could run to (17 December 2026, 22 January 2027, 11 February 2027). The analysis of Rule 6.2 is unchanged.
+- README, `handbook.md` and `CITATION.cff` to v1.9.1. No file is added, removed, renamed or moved.
+
 ## v1.9.0 (6 December 2026)
 
 Minor release: the federal enforcement layer of the US guide, and register entries from the monthly sweep. On Michael Paik's rulings of 6 December 2026 (KST), which reopen the Maintained tier for this addition. Shipped with the monthly sweep, run on Sunday 6 December 2026, one day early on his ruling. Prepared with Claude, approved by Michael Paik.
