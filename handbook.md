@@ -1,10 +1,10 @@
 # AI Governance for Boards: Handbook
 
 **Son-U Michael Paik**
-CEO, GRC Solutions Korea
+Founder, GRC Solutions Korea
 [www.grcskorea.com](http://www.grcskorea.com)
 
-Version 1.9.1 | 12 December 2026 | License: CC BY-NC-SA 4.0
+Version 1.9.2 | 13 December 2026 | License: CC BY-NC-SA 4.0
 
 *This masthead gives the repository version in which this file last changed; the current repository version is in the [README](README.md).*
 

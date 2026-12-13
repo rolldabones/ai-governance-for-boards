@@ -1,5 +1,13 @@
 # Changelog
 
+## v1.9.2 (13 December 2026)
+
+Byline correction, on Michael Paik's instruction of 13 December 2026 (KST): his title at GRC Solutions Korea is Founder, not CEO. No law, date, status tag or jurisdiction content changes.
+
+- **Credit line at the head of `README.md` and `handbook.md`:** "CEO, GRC Solutions Korea" now reads "Founder, GRC Solutions Korea".
+- **`README.md`, Author and provenance:** "Founder and Chief Executive Officer of GRC Solutions Korea" now reads "the Founder of GRC Solutions Korea".
+- Version line of `README.md` and `handbook.md`, How to Cite and `CITATION.cff` to 1.9.2 in lockstep. `CURRENCY.md` stays at v1.9.1: no row changes. Every other file is unchanged byte for byte. Prepared with Claude, approved by Michael Paik.
+
 ## v1.9.1 (12 December 2026)
 
 Patch release: the dated watch US-3, run early because its trigger was met (the Attorney General's opinion on the Colorado rules issued on 9 December 2026). Calendar entry of 15 December 2026, worked on 12 December 2026 at Michael Paik's direction.
