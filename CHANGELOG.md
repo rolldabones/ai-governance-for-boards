@@ -1,5 +1,13 @@
 # Changelog
 
+## v1.9.3 (15 December 2026)
+
+Patch release: the English title of the Korean AI statute, on Michael Paik's instruction of 15 December 2026 (KST). Prepared with Claude, approved by Michael Paik.
+
+- **Title of the Act:** "Framework Act on the Development of Artificial Intelligence and the Establishment of a Foundation for Trust" now reads "...and the Creation of a Foundation for Trust", the translation of the Korea Legislation Research Institute, read on 15 December 2026 (KST) at elaw.klri.re.kr (Act No. 21311 text). Changed in `05-jurisdictions/korea.md` (instruments line and Regulatory approach), `appendices/references.md` and `CURRENCY.md` row KR-1.
+- **`05-jurisdictions/korea.md`:** the Korean title, 인공지능 발전과 신뢰 기반 조성 등에 관한 기본법, is added under Regulatory approach; a dated amendment note records the change. No statement of the law changes.
+- README, `handbook.md`, `CITATION.cff` and `CURRENCY.md` to v1.9.3. No file is added, removed, renamed or moved.
+
 ## v1.9.2 (13 December 2026)
 
 Byline correction, on Michael Paik's instruction of 13 December 2026 (KST): his title at GRC Solutions Korea is Founder, not CEO. No law, date, status tag or jurisdiction content changes.
