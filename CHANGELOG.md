@@ -1,5 +1,17 @@
 # Changelog
 
+## v1.10.0 (17 December 2026)
+
+Minor release, the first of the integration of 17 December 2026 (KST): new material and corrections in the jurisdiction guides, on Michael Paik's rulings of that evening, after this repository moved from Maintained to Developed (`account-maintenance` v1.15.0). Every reworded fact, date and link below was read at its primary source in the browser on 17 December 2026 (KST). Prepared with Claude, approved by Michael Paik.
+
+- **`05-jurisdictions/eu.md`:** Board priority 2 corrected (the Act's own categories replace "transparency-only or minimal"). The timeline in date order, with three additions: the 2 August 2027 duties for general-purpose AI models already on the market (Article 111(3)) and the national sandbox date (Article 57(1)); the 2 August 2030 date for public-authority systems (Article 111(2)); the penalty chapter's 2 August 2025 date with the Article 101 exception. New subsections *Systems already on the market* (Article 111(2)) and *Enforcement so far* (the Commission's enforcement page; the order in Case C-245/25). Board priority 3 records the end of the Article 111(4) transition; priority 5 records EN 18286:2026 (Implementing Decision (EU) 2026/2274). A dated amendment note records the changes.
+- **`05-jurisdictions/us.md`:** the Utah sentence corrected (Utah Code 13-77, SB 226 of 2025; the AI Policy Act chapter repealed 1 July 2027). New subsection *Bills often cited as law* (the American Data Privacy and Protection Act, the Algorithmic Accountability Act of 2025, California AB 1018). A dated amendment note records the changes.
+- **`05-jurisdictions/comparison.md`:** a dated table, *Other jurisdictions, status at 17 December 2026* (Japan, China, United Kingdom, Canada, Singapore, Brazil, India, Taiwan, Council of Europe). Not a maintained guide; no row carries a watch.
+- **`05-jurisdictions/vietnam.md`:** a dated note on Board priority 3 (frozen guide; text unchanged).
+- **`CURRENCY.md`:** rows US-6 (Utah Code 13-77; Connecticut Public Act 26-15, effective dates to 15 January 2027), EU-1 (re-read), VN-4 and AU-2 (dated notes; APP 1.7 to 1.9 commenced 10 December 2026); new rows EU-6 (EN 18286:2026) and OJ-1 (the dated table).
+- **Held:** the Korea operator sentence in `korea.md` and `comparison.md`, to the 22 January 2027 Korea check.
+- README, `handbook.md`, `CITATION.cff` and `CURRENCY.md` to v1.10.0. No file is removed, renamed or moved.
+
 ## v1.9.5 (17 December 2026)
 
 Editorial release, on Michael Paik's instruction of 17 December 2026 (KST). No statement of the law changes.
