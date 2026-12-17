@@ -1,5 +1,13 @@
 # Changelog
 
+## v1.9.4 (17 December 2026)
+
+Same-day correction release, on Michael Paik's ruling of 17 December 2026 (KST): two statements of the law that were wrong or misleading today. Prepared with Claude, approved by Michael Paik.
+
+- **`05-jurisdictions/eu.md`, Regulatory approach:** "minimal-risk systems ... carry none" is replaced. Article 4 (AI literacy, as amended) binds every provider and deployer whatever the risk, and "limited" and "minimal" risk are not classes the Act defines. Read in the consolidated text of 27 July 2026, Articles 4 and 50, on 17 December 2026. A dated amendment note records the change. Point 2 of *Board priorities in the EU* follows with the next monthly release.
+- **`05-jurisdictions/us.md`, The rest of the map:** the closing sentence now names Connecticut Public Act 26-15 (Substitute SB 5, signed 27 May 2026), read from the bill status page and the Office of Legislative Research summary on 17 December 2026; the unverified clause "broad bills remain pending in several states" is removed. A dated amendment note records the change. `CURRENCY.md` row US-6 takes the act on 15 January 2027.
+- README, `handbook.md`, `CITATION.cff` and `CURRENCY.md` to v1.9.4. No file is added, removed, renamed or moved.
+
 ## v1.9.3 (15 December 2026)
 
 Patch release: the English title of the Korean AI statute, on Michael Paik's instruction of 15 December 2026 (KST). Prepared with Claude, approved by Michael Paik.
