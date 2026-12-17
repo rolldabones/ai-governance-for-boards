@@ -1,5 +1,14 @@
 # Changelog
 
+## v1.11.0 (17 December 2026)
+
+Minor release, the second of the integration of 17 December 2026 (KST): additions to the EU guide and the glossary, on Michael Paik's rulings of that evening. Every new fact, date and link was read at its primary source in the browser on 17 December 2026 (KST). Prepared with Claude, approved by Michael Paik.
+
+- **`05-jurisdictions/eu.md`:** new subsections *Prohibited practices* (the ten Article 5 practices, three common misreadings, Article 5(1a)) and *General-purpose AI models* (Articles 51(2), 53(1), 55(1) and 111(3)); Board priority 6 on the fundamental rights impact assessment (Article 27(1), Annex III point 5); under *Interaction*, *SCHUFA Holding (Scoring)* and *Dun & Bradstreet Austria* on GDPR Articles 22 and 15(1)(h). A second dated amendment note records the additions.
+- **`appendices/glossary.md`:** four entries (fundamental rights impact assessment, harmonized standard, prohibited practice, systemic risk); the watermarking entry records that the Article 111(4) transition has ended.
+- **`CURRENCY.md`:** EU-1 re-read in the respects named; new row EU-7 (the two judgments).
+- README, `handbook.md`, `CITATION.cff` and `CURRENCY.md` to v1.11.0. No file is removed, renamed or moved.
+
 ## v1.10.0 (17 December 2026)
 
 Minor release, the first of the integration of 17 December 2026 (KST): new material and corrections in the jurisdiction guides, on Michael Paik's rulings of that evening, after this repository moved from Maintained to Developed (`account-maintenance` v1.15.0). Every reworded fact, date and link below was read at its primary source in the browser on 17 December 2026 (KST). Prepared with Claude, approved by Michael Paik.
