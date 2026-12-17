@@ -1,5 +1,13 @@
 # Changelog
 
+## v1.9.5 (17 December 2026)
+
+Editorial release, on Michael Paik's instruction of 17 December 2026 (KST). No statement of the law changes.
+
+- **`05-jurisdictions/us.md`:** the eight amendment notes now run newest first (17 December 2026 down to 13 August 2026); before this release the 6, 12 and 17 December notes sat above the older ones in ascending order. The status line now records the 17 December 2026 correction, as it records the earlier ones.
+- **`05-jurisdictions/eu.md`:** the status line now records the 17 December 2026 correction and points to its amendment note under *Regulatory approach*.
+- README, `handbook.md`, `CITATION.cff` and `CURRENCY.md` to v1.9.5. No file is added, removed, renamed or moved.
+
 ## v1.9.4 (17 December 2026)
 
 Same-day correction release, on Michael Paik's ruling of 17 December 2026 (KST): two statements of the law that were wrong or misleading today. Prepared with Claude, approved by Michael Paik.

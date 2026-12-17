@@ -1,6 +1,6 @@
 # Currency register
 
-**v1.9.4 · 17 December 2026 (KST) · one row per instrument this handbook or the study [the-ungoverned-channel](https://github.com/rolldabones/the-ungoverned-channel) relies on: what it is, where the handbook or the study cites it, its status tag, the date to which it was last verified, the primary address and the next check.**
+**v1.9.5 · 17 December 2026 (KST) · one row per instrument this handbook or the study [the-ungoverned-channel](https://github.com/rolldabones/the-ungoverned-channel) relies on: what it is, where the handbook or the study cites it, its status tag, the date to which it was last verified, the primary address and the next check.**
 
 This register replaces nothing in the guides' prose and restates no figure. The guides keep their analysis; the dates live here, once. A guide's status line binds only in the respects it names (see the [currency and status convention](05-jurisdictions/comparison.md#currency-and-status-convention)); a row here binds for the instrument it names. The four status tags are those of the convention: **Binding law**, **Regulator guidance**, **Proposed**, **Author's doctrine**, with **Enacted, not in effect** and **Unknown** added here because the register needs them. **[opened]** means the address was read on the as-at date; **[address]** means it is the publisher's canonical address, not opened in that pass. The quarterly preemption watch the US guide prescribes is row US-1.
 
