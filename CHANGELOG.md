@@ -1,5 +1,15 @@
 # Changelog
 
+## v1.11.1 (18 December 2026)
+
+Patch release, a same-day correction on Michael Paik's rulings of 18 December 2026 (KST), from findings 1 and 3 of the read-only audit of that day. Two live pages described the Australian automated decision-making disclosure duty as still to come, and the comparison table carried a Vietnam duty that the frozen guide's dated note marks unconfirmed. Prepared with Claude, approved by Michael Paik.
+
+- **`06-best-practices/board-questions.md`, question 18:** asks whether the privacy policy carries the automated decision-making disclosures required since 10 December 2026, in place of "are we ready for the December 2026" disclosures. Australian Privacy Principles 1.7 to 1.9 commenced on 10 December 2026 (Privacy and Other Legislation Amendment Act 2024, No. 128, section 2, table item 7, and Schedule 1, Part 15, read as made at [legislation.gov.au](https://www.legislation.gov.au/C2024A00128/asmade/2024-12-10/text/original/epub/OEBPS/document_1/document_1.html) in the browser on 18 December 2026 (KST); later amendments of the Act were not checked).
+- **`handbook.md`, Part 2:** "Australia's incoming Privacy Act disclosure duty" becomes "Australia's Privacy Act disclosure duty, in effect since 10 December 2026", on the same reading.
+- **`05-jurisdictions/comparison.md`:** a dated note under the table on the Vietnam cell of *Transparency and provenance*. The column is frozen and the cell is not changed; the note restates the reading of 16 December 2026 already recorded in `vietnam.md` and CURRENCY row VN-4. No Vietnamese text was read for this release.
+- **Not changed:** `05-jurisdictions/australia.md`, a frozen guide; CURRENCY row AU-2, whose status tag is queued for the sweep.
+- README, `handbook.md`, `CITATION.cff` and `CURRENCY.md` to v1.11.1. No file is added, removed, renamed or moved.
+
 ## v1.11.0 (17 December 2026)
 
 Minor release, the second of the integration of 17 December 2026 (KST): additions to the EU guide and the glossary, on Michael Paik's rulings of that evening. Every new fact, date and link was read at its primary source in the browser on 17 December 2026 (KST). Prepared with Claude, approved by Michael Paik.

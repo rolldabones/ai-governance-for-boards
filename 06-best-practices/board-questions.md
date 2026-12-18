@@ -88,7 +88,7 @@ Element questions for strategy, accountability, controls, culture and value live
 
    Detects: no paired flag.
 
-18. In Australia, are we ready for the December 2026 automated decision-making privacy disclosures, and is our program aligned to the six essential practices?
+18. In Australia, does our privacy policy carry the automated decision-making disclosures required since 10 December 2026, and is our program aligned to the six essential practices?
 
    Detects: no paired flag.
 

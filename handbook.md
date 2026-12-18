@@ -4,7 +4,7 @@
 Founder, GRC Solutions Korea
 [www.grcskorea.com](http://www.grcskorea.com)
 
-Version 1.11.0 | 17 December 2026 | License: CC BY-NC-SA 4.0
+Version 1.11.1 | 18 December 2026 | License: CC BY-NC-SA 4.0
 
 *This masthead gives the repository version in which this file last changed; the current repository version is in the [README](README.md).*
 
@@ -198,7 +198,7 @@ AI is not one technology, and the governance burden differs sharply by category.
 
 ##### Traditional (analytical) AI
 
-Systems trained to perform defined, specialized tasks: machine learning classifiers, recommendation engines, credit scoring models, facial recognition, automated decision-making. This is the category most existing regulation was written for. Its characteristic risks are bias, drift and opacity in consequential decisions, which is why automated decision-making rules (the EU AI Act's high-risk categories, Korea's high-impact AI, Colorado's automated decision-making technology regime, Australia's incoming Privacy Act disclosure duty) concentrate here.
+Systems trained to perform defined, specialized tasks: machine learning classifiers, recommendation engines, credit scoring models, facial recognition, automated decision-making. This is the category most existing regulation was written for. Its characteristic risks are bias, drift and opacity in consequential decisions, which is why automated decision-making rules (the EU AI Act's high-risk categories, Korea's high-impact AI, Colorado's automated decision-making technology regime, Australia's Privacy Act disclosure duty, in effect since 10 December 2026) concentrate here.
 
 ##### Generative AI
 
