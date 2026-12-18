@@ -35,7 +35,7 @@ Definitions as used in this handbook. Where a term carries a specific statutory 
 | Traditional (analytical) AI | AI systems trained to perform defined, specialized tasks: pattern identification, prediction, optimization. Often called narrow AI. |
 | Prohibited practice (EU) | One of the ten AI practices Article 5 of the EU AI Act bans outright, whatever the system's risk class; breach sits in the top fine tier. See the [EU guide](../05-jurisdictions/eu.md#prohibited-practices). |
 | Systemic risk (EU, GPAI) | The class of general-purpose AI model that carries additional duties under Article 55 of the EU AI Act; a model is presumed to have the high-impact capabilities that place it there when its training used more than 10^25 floating-point operations (Article 51(2)). |
-| Watermarking (content provenance) | Embedding human-perceptible or machine-readable indicators that content is AI-generated; statutory in Korea and Vietnam, required in the EU from 2 August 2026 (the Article 111(4) transition for systems placed on the market before that date ended on 2 December 2026) and in California under phased transparency rules. |
+| Watermarking (content provenance) | Embedding human-perceptible or machine-readable indicators that content is AI-generated; statutory in Korea and Vietnam, required of providers in the EU from 2 August 2026, in machine-readable form and with exceptions, standard editing among them (Article 50(2); the Article 111(4) transition for systems placed on the market before that date ended on 2 December 2026; see [Board priority 3](../05-jurisdictions/eu.md#board-priorities-in-the-eu)) and in California under phased transparency rules. |
 
 ---
 

@@ -1,5 +1,15 @@
 # Changelog
 
+## v1.11.2 (18 December 2026)
+
+Patch release, a same-day correction on Michael Paik's ruling of 18 December 2026 (KST), from a finding of the weekly repository review of that day (BRD-EU-MARK-01). The EU guide told boards that every generative system must meet the marking duty of Article 50(2) of Regulation (EU) 2024/1689; the duty falls on providers and has exceptions. Prepared with Claude, approved by Michael Paik.
+
+- **`05-jurisdictions/eu.md`, Board priority 3:** names the provider as the party bound, states the three exceptions in Article 50(2) and tells the board what to ask for each function. A dated amendment note records the correction, and the status line points to it. Read on 18 December 2026 (KST) in the [consolidated text of 27 July 2026](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727), Articles 50 and 111(4).
+- **`appendices/glossary.md`, Watermarking:** the EU clause says that the duty is the provider's and has exceptions, and links to Board priority 3.
+- **`CURRENCY.md`:** EU-1 re-read in the respects named.
+- **Not changed:** the review's second finding, on the Australian disclosure duty (BRD-AU-DISC-01). It read v1.11.0; v1.11.1 had already corrected question 18 and `handbook.md`.
+- README, `handbook.md`, `CITATION.cff` and `CURRENCY.md` to v1.11.2. No file is added, removed, renamed or moved.
+
 ## v1.11.1 (18 December 2026)
 
 Patch release, a same-day correction on Michael Paik's rulings of 18 December 2026 (KST), from findings 1 and 3 of the read-only audit of that day. Two live pages described the Australian automated decision-making disclosure duty as still to come, and the comparison table carried a Vietnam duty that the frozen guide's dated note marks unconfirmed. Prepared with Claude, approved by Michael Paik.
