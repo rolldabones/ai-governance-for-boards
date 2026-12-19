@@ -1,5 +1,15 @@
 # Changelog
 
+## v1.11.4 (19 December 2026)
+
+Patch release, a same-day correction. Four live pages told boards that enforcement of Colorado's automated decision-making regime is stayed. On 18 December 2026 xAI dismissed *X.AI LLC v. Weiser*, the action in which the stay was ordered (ECF No. 31). Whether the stay survives is Unknown, and the guide no longer lets a board rely on it. This also closes the dated watch on US-3 of 18 December 2026.
+
+- **`05-jurisdictions/us.md`:** a dated paragraph, *The stay after 18 December 2026*; two sentences struck; two status tags, Board priority 2 and the history sentence conformed; the question of xAI's 28 days marked moot; a dated amendment note. The analysis of Rule 6.2 was checked against the final text as filed and stands.
+- **`05-jurisdictions/comparison.md`:** the three Colorado enforcement entries.
+- **`CURRENCY.md`:** US-2 and US-3. US-3's next check is 2 January 2027, with US-2.
+- **`appendices/references.md`:** the Colorado entry, with the notice added.
+- README, `handbook.md`, `CITATION.cff` and `CURRENCY.md` to v1.11.4. No file is added, removed, renamed or moved.
+
 ## v1.11.3 (19 December 2026)
 
 Patch release, on Michael Paik's ruling of 19 December 2026 (KST): production credit lines are removed from this repository. No statement of law changes. A further December release, as an exception to one release per repository per month.
