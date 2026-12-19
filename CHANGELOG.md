@@ -1,8 +1,15 @@
 # Changelog
 
+## v1.11.3 (19 December 2026)
+
+Patch release, on Michael Paik's ruling of 19 December 2026 (KST): production credit lines are removed from this repository. No statement of law changes. A further December release, as an exception to one release per repository per month.
+
+- **`CHANGELOG.md`:** the credit line is removed from earlier entries. Nothing else in them changes.
+- README, `handbook.md`, `CURRENCY.md` and `CITATION.cff` to v1.11.3 in lockstep. No row of `CURRENCY.md` was re-read.
+
 ## v1.11.2 (18 December 2026)
 
-Patch release, a same-day correction on Michael Paik's ruling of 18 December 2026 (KST), from a finding of the weekly repository review of that day (BRD-EU-MARK-01). The EU guide told boards that every generative system must meet the marking duty of Article 50(2) of Regulation (EU) 2024/1689; the duty falls on providers and has exceptions. Prepared with Claude, approved by Michael Paik.
+Patch release, a same-day correction on Michael Paik's ruling of 18 December 2026 (KST), from a finding of the weekly repository review of that day (BRD-EU-MARK-01). The EU guide told boards that every generative system must meet the marking duty of Article 50(2) of Regulation (EU) 2024/1689; the duty falls on providers and has exceptions.
 
 - **`05-jurisdictions/eu.md`, Board priority 3:** names the provider as the party bound, states the three exceptions in Article 50(2) and tells the board what to ask for each function. A dated amendment note records the correction, and the status line points to it. Read on 18 December 2026 (KST) in the [consolidated text of 27 July 2026](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727), Articles 50 and 111(4).
 - **`appendices/glossary.md`, Watermarking:** the EU clause says that the duty is the provider's and has exceptions, and links to Board priority 3.
@@ -12,7 +19,7 @@ Patch release, a same-day correction on Michael Paik's ruling of 18 December 202
 
 ## v1.11.1 (18 December 2026)
 
-Patch release, a same-day correction on Michael Paik's rulings of 18 December 2026 (KST), from findings 1 and 3 of the read-only audit of that day. Two live pages described the Australian automated decision-making disclosure duty as still to come, and the comparison table carried a Vietnam duty that the frozen guide's dated note marks unconfirmed. Prepared with Claude, approved by Michael Paik.
+Patch release, a same-day correction on Michael Paik's rulings of 18 December 2026 (KST), from findings 1 and 3 of the read-only audit of that day. Two live pages described the Australian automated decision-making disclosure duty as still to come, and the comparison table carried a Vietnam duty that the frozen guide's dated note marks unconfirmed.
 
 - **`06-best-practices/board-questions.md`, question 18:** asks whether the privacy policy carries the automated decision-making disclosures required since 10 December 2026, in place of "are we ready for the December 2026" disclosures. Australian Privacy Principles 1.7 to 1.9 commenced on 10 December 2026 (Privacy and Other Legislation Amendment Act 2024, No. 128, section 2, table item 7, and Schedule 1, Part 15, read as made at [legislation.gov.au](https://www.legislation.gov.au/C2024A00128/asmade/2024-12-10/text/original/epub/OEBPS/document_1/document_1.html) in the browser on 18 December 2026 (KST); later amendments of the Act were not checked).
 - **`handbook.md`, Part 2:** "Australia's incoming Privacy Act disclosure duty" becomes "Australia's Privacy Act disclosure duty, in effect since 10 December 2026", on the same reading.
@@ -22,7 +29,7 @@ Patch release, a same-day correction on Michael Paik's rulings of 18 December 20
 
 ## v1.11.0 (17 December 2026)
 
-Minor release, the second of the integration of 17 December 2026 (KST): additions to the EU guide and the glossary, on Michael Paik's rulings of that evening. Every new fact, date and link was read at its primary source in the browser on 17 December 2026 (KST). Prepared with Claude, approved by Michael Paik.
+Minor release, the second of the integration of 17 December 2026 (KST): additions to the EU guide and the glossary, on Michael Paik's rulings of that evening. Every new fact, date and link was read at its primary source in the browser on 17 December 2026 (KST).
 
 - **`05-jurisdictions/eu.md`:** new subsections *Prohibited practices* (the ten Article 5 practices, three common misreadings, Article 5(1a)) and *General-purpose AI models* (Articles 51(2), 53(1), 55(1) and 111(3)); Board priority 6 on the fundamental rights impact assessment (Article 27(1), Annex III point 5); under *Interaction*, *SCHUFA Holding (Scoring)* and *Dun & Bradstreet Austria* on GDPR Articles 22 and 15(1)(h). A second dated amendment note records the additions.
 - **`appendices/glossary.md`:** four entries (fundamental rights impact assessment, harmonized standard, prohibited practice, systemic risk); the watermarking entry records that the Article 111(4) transition has ended.
@@ -31,7 +38,7 @@ Minor release, the second of the integration of 17 December 2026 (KST): addition
 
 ## v1.10.0 (17 December 2026)
 
-Minor release, the first of the integration of 17 December 2026 (KST): new material and corrections in the jurisdiction guides, on Michael Paik's rulings of that evening, after this repository moved from Maintained to Developed (`account-maintenance` v1.15.0). Every reworded fact, date and link below was read at its primary source in the browser on 17 December 2026 (KST). Prepared with Claude, approved by Michael Paik.
+Minor release, the first of the integration of 17 December 2026 (KST): new material and corrections in the jurisdiction guides, on Michael Paik's rulings of that evening, after this repository moved from Maintained to Developed (`account-maintenance` v1.15.0). Every reworded fact, date and link below was read at its primary source in the browser on 17 December 2026 (KST).
 
 - **`05-jurisdictions/eu.md`:** Board priority 2 corrected (the Act's own categories replace "transparency-only or minimal"). The timeline in date order, with three additions: the 2 August 2027 duties for general-purpose AI models already on the market (Article 111(3)) and the national sandbox date (Article 57(1)); the 2 August 2030 date for public-authority systems (Article 111(2)); the penalty chapter's 2 August 2025 date with the Article 101 exception. New subsections *Systems already on the market* (Article 111(2)) and *Enforcement so far* (the Commission's enforcement page; the order in Case C-245/25). Board priority 3 records the end of the Article 111(4) transition; priority 5 records EN 18286:2026 (Implementing Decision (EU) 2026/2274). A dated amendment note records the changes.
 - **`05-jurisdictions/us.md`:** the Utah sentence corrected (Utah Code 13-77, SB 226 of 2025; the AI Policy Act chapter repealed 1 July 2027). New subsection *Bills often cited as law* (the American Data Privacy and Protection Act, the Algorithmic Accountability Act of 2025, California AB 1018). A dated amendment note records the changes.
@@ -51,7 +58,7 @@ Editorial release, on Michael Paik's instruction of 17 December 2026 (KST). No s
 
 ## v1.9.4 (17 December 2026)
 
-Same-day correction release, on Michael Paik's ruling of 17 December 2026 (KST): two statements of the law that were wrong or misleading today. Prepared with Claude, approved by Michael Paik.
+Same-day correction release, on Michael Paik's ruling of 17 December 2026 (KST): two statements of the law that were wrong or misleading today.
 
 - **`05-jurisdictions/eu.md`, Regulatory approach:** "minimal-risk systems ... carry none" is replaced. Article 4 (AI literacy, as amended) binds every provider and deployer whatever the risk, and "limited" and "minimal" risk are not classes the Act defines. Read in the consolidated text of 27 July 2026, Articles 4 and 50, on 17 December 2026. A dated amendment note records the change. Point 2 of *Board priorities in the EU* follows with the next monthly release.
 - **`05-jurisdictions/us.md`, The rest of the map:** the closing sentence now names Connecticut Public Act 26-15 (Substitute SB 5, signed 27 May 2026), read from the bill status page and the Office of Legislative Research summary on 17 December 2026; the unverified clause "broad bills remain pending in several states" is removed. A dated amendment note records the change. `CURRENCY.md` row US-6 takes the act on 15 January 2027.
@@ -59,7 +66,7 @@ Same-day correction release, on Michael Paik's ruling of 17 December 2026 (KST):
 
 ## v1.9.3 (15 December 2026)
 
-Patch release: the English title of the Korean AI statute, on Michael Paik's instruction of 15 December 2026 (KST). Prepared with Claude, approved by Michael Paik.
+Patch release: the English title of the Korean AI statute, on Michael Paik's instruction of 15 December 2026 (KST).
 
 - **Title of the Act:** "Framework Act on the Development of Artificial Intelligence and the Establishment of a Foundation for Trust" now reads "...and the Creation of a Foundation for Trust", the translation of the Korea Legislation Research Institute, read on 15 December 2026 (KST) at elaw.klri.re.kr (Act No. 21311 text). Changed in `05-jurisdictions/korea.md` (instruments line and Regulatory approach), `appendices/references.md` and `CURRENCY.md` row KR-1.
 - **`05-jurisdictions/korea.md`:** the Korean title, 인공지능 발전과 신뢰 기반 조성 등에 관한 기본법, is added under Regulatory approach; a dated amendment note records the change. No statement of the law changes.
@@ -71,7 +78,7 @@ Byline correction, on Michael Paik's instruction of 13 December 2026 (KST): his 
 
 - **Credit line at the head of `README.md` and `handbook.md`:** "CEO, GRC Solutions Korea" now reads "Founder, GRC Solutions Korea".
 - **`README.md`, Author and provenance:** "Founder and Chief Executive Officer of GRC Solutions Korea" now reads "the Founder of GRC Solutions Korea".
-- Version line of `README.md` and `handbook.md`, How to Cite and `CITATION.cff` to 1.9.2 in lockstep. `CURRENCY.md` stays at v1.9.1: no row changes. Every other file is unchanged byte for byte. Prepared with Claude, approved by Michael Paik.
+- Version line of `README.md` and `handbook.md`, How to Cite and `CITATION.cff` to 1.9.2 in lockstep. `CURRENCY.md` stays at v1.9.1: no row changes. Every other file is unchanged byte for byte.
 
 ## v1.9.1 (12 December 2026)
 
@@ -83,7 +90,7 @@ Patch release: the dated watch US-3, run early because its trigger was met (the 
 
 ## v1.9.0 (6 December 2026)
 
-Minor release: the federal enforcement layer of the US guide, and register entries from the monthly sweep. On Michael Paik's rulings of 6 December 2026 (KST), which reopen the Maintained tier for this addition. Shipped with the monthly sweep, run on Sunday 6 December 2026, one day early on his ruling. Prepared with Claude, approved by Michael Paik.
+Minor release: the federal enforcement layer of the US guide, and register entries from the monthly sweep. On Michael Paik's rulings of 6 December 2026 (KST), which reopen the Maintained tier for this addition. Shipped with the monthly sweep, run on Sunday 6 December 2026, one day early on his ruling.
 
 - **`05-jurisdictions/us.md`:** a new subsection, *Federal enforcement: how a prosecutor will judge the program*, after *Regulatory approach*: the terminology of Executive Order 14434; the White House Accord of 29 September 2026, a voluntary commitment; the Department of Justice task force of 13 October 2026; and the Attorney General's memorandum of 3 December 2026, read as seven points and four board tests (authority, reconstruction, restriction, incentives). Status line and a dated amendment note. Each source is cited as read on 6 December 2026 (KST) in the session that drafted the subsection.
 - **`06-best-practices/board-questions.md`:** new question 17 under Jurisdiction triggers, the four tests as one question; the Australia question is renumbered 18.
@@ -94,7 +101,7 @@ Minor release: the federal enforcement layer of the US guide, and register entri
 
 ## v1.8.8 (2 December 2026)
 
-Patch release: the dated watch EU-1, the Colorado rules as adopted, the Q12 labels and the register rows for the-ungoverned-channel. Calendar entry of 3 December 2026, worked on 2 December 2026 at Michael Paik's request, on his rulings of 26 November and 1 December 2026. Prepared with Claude, approved by Michael Paik.
+Patch release: the dated watch EU-1, the Colorado rules as adopted, the Q12 labels and the register rows for the-ungoverned-channel. Calendar entry of 3 December 2026, worked on 2 December 2026 at Michael Paik's request, on his rulings of 26 November and 1 December 2026.
 
 - **`05-jurisdictions/eu.md`, EU AI Act currency note (watch EU-1):** no row of the table changes. A dated paragraph records that Article 5(1), first subparagraph, points (ba) and (bb), and Article 5(1a) and (1b) apply from 2 December 2026 and that the Article 111(4) transition for the Article 50(2) marking duty is spent after that date. Read on 2 December 2026 (KST) in the Official Journal text of Regulation (EU) 2026/1744: Article 1, points (7), (39)(b) and (40)(a). The EUR-Lex record of Regulation (EU) 2024/1689 lists Regulation (EU) 2026/1744 as its only modifying act and no English-language corrigendum. The GDPR Omnibus sentence now says what EUR-Lex shows: no act amending Regulation (EU) 2016/679; the proposal's stage stays Unknown. The status line names the re-read.
 - **`05-jurisdictions/us.md`, Colorado:** a dated paragraph, *The rules, as adopted*, follows the stay paragraph. The Department of Law adopted 4 CCR 904-6 on 19 November 2026 and requested the Attorney General's opinion; on 2 December 2026 the Secretary of State's eDocket record (2026-00360) showed no opinion issued and no filing, so the rules are not final. Rule 6.2's rebuttable presumption of material influence is stated as the adopted text reads, read in full on 2 December 2026: an output that constrains an option set, sets a threshold or produces a rank, score, classification, recommendation, prediction or other inference about the individual, where the deployer reviews it, uses it to screen data or uses it without human involvement. ⚠ Whether paragraph 2 of the stay order counts xAI's 28 days from the adoption (deadline 17 December 2026) or from finality is flagged for counsel. A dated amendment note records the reads; the status line names it. No earlier statement is corrected.
@@ -104,7 +111,7 @@ Patch release: the dated watch EU-1, the Colorado rules as adopted, the Q12 labe
 
 ## v1.8.7 (29 November 2026)
 
-Patch release: the Korea retention duty corrected in scope and citation. Sunday checker item 1 of 29 November 2026, worked on Michael Paik's instruction of that day. Prepared with Claude, approved by Michael Paik.
+Patch release: the Korea retention duty corrected in scope and citation. Sunday checker item 1 of 29 November 2026, worked on Michael Paik's instruction of that day.
 
 - **`05-jurisdictions/korea.md`, Cross-cutting obligations: struck.** The sentence "Operators must retain documentation of risk management, explanation protocols and user protection measures for five years", pinpointed to Act Art. 36(1) and Enforcement Decree Art. 29(1) and (2), overstated the duty and cited the domestic-agent provisions. It now reads "Operators providing high-impact AI or products or services using it must retain documentary evidence of the Article 34(1) measures for five years (Enforcement Decree Article 27(2))", tagged Binding law, pinpoint Act Art. 34(1) and Decree Art. 27(2), as at 29 November 2026 (KST). Both provisions were read in Korean at law.go.kr on 29 November 2026: Decree Art. 27(2) as consolidated at Presidential Decree No. 36580, in force 20 August 2026, and Act Art. 34(1) at Act No. 21311. The Art. 36(1) and Art. 29(1) and (2) pinpoint now follows the domestic-agent sentence it supports, with its date of 20 October 2026 unchanged and not re-verified. A dated amendment note records the change and the status line names it.
 - **`handbook.md`, the three tests (survivor, `HANDBOOK.md` §6 rule 3):** the Korea sentence carries the same scope, operators that provide high-impact AI or products or services using it, and the same object, documentary evidence of the Article 34(1) measures. Its citation, Decree Art. 27(2), was already correct.
@@ -114,7 +121,7 @@ Patch release: the Korea retention duty corrected in scope and citation. Sunday 
 
 ## v1.8.6 (26 November 2026)
 
-Patch release: the Australia and Vietnam guides are frozen as dated guides. On Michael Paik's rulings of 26 November 2026, recorded in DISPOSITION.md in the profile repository: thirteen repositories of the account were archived that day as dated editions. Prepared with Claude, approved by Michael Paik.
+Patch release: the Australia and Vietnam guides are frozen as dated guides. On Michael Paik's rulings of 26 November 2026, recorded in DISPOSITION.md in the profile repository: thirteen repositories of the account were archived that day as dated editions.
 
 - **`05-jurisdictions/australia.md` and `05-jurisdictions/vietnam.md`:** each status line now opens "a dated guide, frozen on 26 November 2026 and not updated after that date". The guides for the European Union, the United States and Korea stay maintained. No statement of law in either frozen guide is changed by this release, and none is re-verified: the Australia guide still describes as enacted and not yet in effect a disclosure duty that begins on 10 December 2026.
 - **`05-jurisdictions/comparison.md`:** the opening says the Vietnam and Australia columns are frozen with their guides.
@@ -124,7 +131,7 @@ Patch release: the Australia and Vietnam guides are frozen as dated guides. On M
 
 ## v1.8.5 (26 November 2026)
 
-Patch release. Three doctrine forms and three Colorado status tags corrected. Account review of 10 November 2026, High findings, accepted by Michael Paik that day; worked on his ruling of 26 November 2026 that every open High finding is fixed before the account's disposition of that weekend. Prepared with Claude, approved by Michael Paik.
+Patch release. Three doctrine forms and three Colorado status tags corrected. Account review of 10 November 2026, High findings, accepted by Michael Paik that day; worked on his ruling of 26 November 2026 that every open High finding is fixed before the account's disposition of that weekend.
 
 - **`handbook.md`, Informed Intent, the doctrine statement** (CSV row 793, ruling #49) dropped the authorizer limb. It now closes "given by a human who meets the five authorizer conditions", as DOCTRINE.md section 2 states the doctrine.
 - **`appendices/glossary.md`, Informed Intent** (CSV row 794, ruling #48) gave only the board-altitude five elements. It now leads with the section 8 sentence form verbatim and keeps the five elements as the altitude restatement that DOCTRINE.md section 2 records.
@@ -135,7 +142,7 @@ Patch release. Three doctrine forms and three Colorado status tags corrected. Ac
 
 ## v1.8.4 (18 November 2026)
 
-Patch release: one board question added, from the Stanford AI Index Report 2026, Chapter 3 integration of 18 November 2026 (account-maintenance `DECISIONS.md` section A), under Michael Paik's reopening of the no-further-additions rule for this work behind a Phase 0 gate. Prepared with Claude, approved by Michael Paik.
+Patch release: one board question added, from the Stanford AI Index Report 2026, Chapter 3 integration of 18 November 2026 (account-maintenance `DECISIONS.md` section A), under Michael Paik's reopening of the no-further-additions rule for this work behind a Phase 0 gate.
 
 - **`06-best-practices/board-questions.md`, Risk and controls:** question 7, on AI incident response: when it was last exercised, who owns it and on what evidence management rates it, paired with red flag 8. Neither the bank nor the handbook's element questions asked about incident response. Later questions renumbered 8 to 17; no file in the account cites a question of the bank by number.
 - **`appendices/references.md`, Practice literature:** the AI Index Report 2026, Chapter 3, Figure 3.3.4, the source of the question's one figure.
@@ -144,7 +151,7 @@ Patch release: one board question added, from the Stanford AI Index Report 2026,
 
 ## v1.8.3 (16 November 2026)
 
-Patch release: a correction of substance in the Texas entry, account-maintenance `OPEN-ITEMS.md` item 49(a), made on Michael Paik's instruction of 16 November 2026. Found by the book's re-verification of the same day (final-liability-rests-with-the-human-book-wip v1.12.5), which read the enrolled bill, the codified chapter and the bill history on capitol.texas.gov. Prepared with Claude, approved by Michael Paik.
+Patch release: a correction of substance in the Texas entry, account-maintenance `OPEN-ITEMS.md` item 49(a), made on Michael Paik's instruction of 16 November 2026. Found by the book's re-verification of the same day (final-liability-rests-with-the-human-book-wip v1.12.5), which read the enrolled bill, the codified chapter and the bill history on capitol.texas.gov.
 
 - **Struck.** `05-jurisdictions/us.md`, Texas: ~~Compliance with the NIST AI Risk Management Framework supports an affirmative defense.~~ Board priority 1: ~~earns an affirmative defense in Texas~~. `appendices/references.md`, the NIST entry: ~~compliance supports an affirmative defense under Texas TRAIGA~~. Tex. Bus. & Com. Code § 552.105(e) protects a defendant that discovers the violation through feedback, testing, state-agency guidelines or, if it substantially complies with the NIST AI RMF Generative Artificial Intelligence Profile or another recognized framework, an internal review process; each passage now says so, and the Texas entry adds the 60-day cure period after notice (§ 552.104). A dated amendment note and the status line record the change. The struck claims are registered in account-maintenance `tools/supersession-register.json`.
 - **`CURRENCY.md` row US-6:** Texas HB 149 and NYC Local Law 144 re-dated to 16 November 2026 in the respects read, with the two addresses opened; the row's other instruments keep their early July date, not re-verified. Register to v1.7.3. No other row moves.
@@ -152,7 +159,7 @@ Patch release: a correction of substance in the Texas entry, account-maintenance
 
 ## v1.8.2 (9 November 2026)
 
-Patch release. Train D of the improvement rotation (review of 24 October 2026). Prepared with Claude, approved by Michael Paik.
+Patch release. Train D of the improvement rotation (review of 24 October 2026).
 
 - README, License: one line points to `rolldabones/LICENSING.md` (v1.0.0, new), which states once what the account's two licenses permit, that a Client's use in its own operations may fall outside NonCommercial, how to ask and why the two licenses do not mix.
 - README, `handbook.md` and `CITATION.cff` to v1.8.2; no other file changed.
@@ -160,11 +167,11 @@ Patch release. Train D of the improvement rotation (review of 24 October 2026). 
 ## v1.8.1 (3 November 2026)
 
 - `appendices/references.md`, the opening note: an entry marked [opened] "was read at that address on 15 October 2026 (KST)", without "in the whole-account review or by its delegated reviewers"; no entry changed.
-- README, `handbook.md` and `CITATION.cff` to v1.8.1; CURRENCY.md unchanged. Train C of the improvement rotation (review of 24 October 2026). Prepared with Claude, approved by Michael Paik.
+- README, `handbook.md` and `CITATION.cff` to v1.8.1; CURRENCY.md unchanged. Train C of the improvement rotation (review of 24 October 2026).
 
 ## v1.8.0 (2 November 2026)
 
-Minor release: attribution of the AICD and UTS Human Technology Institute guide, and the passages derived from it restated in the author's words. On Michael Paik's rulings of 2 November 2026, train B of the improvement rotation (review of 24 October 2026, reader report 03). Prepared with Claude, approved by Michael Paik.
+Minor release: attribution of the AICD and UTS Human Technology Institute guide, and the passages derived from it restated in the author's words. On Michael Paik's rulings of 2 November 2026, train B of the improvement rotation (review of 24 October 2026, reader report 03).
 
 ### Attribution and restatement
 - **Source.** AICD and UTS Human Technology Institute, *A Director's Guide to AI Governance*, Version 2 (June 2026), © 2026 AICD and HTI, licensed CC BY-NC-SA 4.0, read in full against this handbook on 2 November 2026 (KST). Red flags 1 to 16 had followed its sixteen governance red flags one for one, in its order and its four groups, most first sentences near-verbatim; the sixteen Part 3 board questions had followed its four "Questions for directors to ask" boxes; Part 4's return-on-investment framework and three earlier sentences (handbook lines 108, 253 and 454 of v1.7.2) tracked its wording; the handbook and its references called the whole "an original work".
@@ -182,7 +189,7 @@ Minor release: attribution of the AICD and UTS Human Technology Institute guide,
 
 ## v1.7.2 (20 October 2026)
 
-Independent review of 20 October 2026; changes made with Claude, approved by Michael Paik. Corrections of law against primary text, provenance and consistency fixes, doctrine compressions conformed to DOCTRINE.md section 8 and house-style repairs. Findings applied: BRD-01, BRD-02, BRD-03, BRD-04, BRD-05, BRD-06, BRD-07, BRD-08, BRD-09, BRD-10, BRD-11, BRD-12, BRD-13, BRD-14, BRD-15, BRD-16, BRD-17, BRD-18, BRD-19, BRD-20, BRD-21, BRD-23, BRD-24, BRD-25, X-01. BRD-22 (em dashes in a shipped entry) is accepted as shipped.
+Independent review of 20 October 2026. Corrections of law against primary text, provenance and consistency fixes, doctrine compressions conformed to DOCTRINE.md section 8 and house-style repairs. Findings applied: BRD-01, BRD-02, BRD-03, BRD-04, BRD-05, BRD-06, BRD-07, BRD-08, BRD-09, BRD-10, BRD-11, BRD-12, BRD-13, BRD-14, BRD-15, BRD-16, BRD-17, BRD-18, BRD-19, BRD-20, BRD-21, BRD-23, BRD-24, BRD-25, X-01. BRD-22 (em dashes in a shipped entry) is accepted as shipped.
 
 ### Corrections of law (primary text read 20 October 2026 (KST) unless an item says otherwise)
 - **`05-jurisdictions/vietnam.md`, `comparison.md`.** "Calculated as a percentage of global revenue" is struck: Law 134/2025/QH15 sets no penalty amounts; liability is administrative, criminal or civil by severity (Art. 29(1)) and administrative sanctions are left to Government decree (Art. 29(5)) (BRD-01).

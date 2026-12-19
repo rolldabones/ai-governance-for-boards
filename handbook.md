@@ -4,7 +4,7 @@
 Founder, GRC Solutions Korea
 [www.grcskorea.com](http://www.grcskorea.com)
 
-Version 1.11.2 | 18 December 2026 | License: CC BY-NC-SA 4.0
+Version 1.11.3 | 19 December 2026 | License: CC BY-NC-SA 4.0
 
 *This masthead gives the repository version in which this file last changed; the current repository version is in the [README](README.md).*
 
