@@ -2,7 +2,7 @@
 
 **Questions directors can ask verbatim. Organized by governance element, with the doctrine each question serves. A director does not need to know the answer; a director needs to recognize a non-answer.**
 
-Element questions for strategy, accountability, controls, culture and value live in [handbook.md](../handbook.md) Parts 3 and 4, under each section's "Board questions for this element"; this bank carries only the questions those sections do not ask, each paired with the [red flag](red-flags.md) it detects.
+Element questions for strategy, accountability, controls, culture and value live in [handbook.md](../handbook.md) Parts 3 and 4, under each section's "Board questions for this element"; this bank carries only the questions those sections do not ask, most of them paired with the [red flag](red-flags.md) they detect.
 
 ## Strategy and appetite
 
@@ -26,7 +26,7 @@ Element questions for strategy, accountability, controls, culture and value live
 
 ## Risk and controls
 
-5. For our most critical AI vendor: what testing preceded adoption, what are our contractual notification and testing rights, what is the fallback on failure and what would exit cost? (Doctrine: Slow AI, reversibility.)
+5. For our most critical AI vendor: what testing preceded adoption, what are our contractual notification and testing rights, what is the fallback on failure and what would exit cost? (Doctrine: Informed Intent, exit.)
 
    Detects: red flag 18, *Irreversibility normalized*.
 

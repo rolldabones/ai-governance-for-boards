@@ -4,7 +4,7 @@
 Founder, GRC Solutions Korea
 [www.grcskorea.com](http://www.grcskorea.com)
 
-Version 1.11.4 | 19 December 2026 | License: CC BY-NC-SA 4.0
+Version 1.12.0 | 24 December 2026 | License: CC BY-NC-SA 4.0
 
 *This masthead gives the repository version in which this file last changed; the current repository version is in the [README](README.md).*
 
@@ -77,7 +77,7 @@ It is not a moratorium, a preference for legacy technology or an excuse for boar
 
 #### The problem Final Liability answers
 
-AI creates a new and seductive form of accountability laundering. When a human employee makes a bad credit decision, mishandles a customer or breaches a regulation, the chain of responsibility is familiar: the employee, the supervisor, the executive, the board. When an AI system does the same thing, organizations reach instinctively for a fourth party: the model did it, the vendor trained it, the data was biased. Courts and regulators have already rejected this move. In *Moffatt v. Air Canada*, 2024 BCCRT 149, the British Columbia Civil Resolution Tribunal dismissed the argument that the company was not responsible for its own chatbot's misstatements. Vietnam's AI Law writes the principle into statute: AI assists humans and humans retain oversight of important decisions. Australian regulators have stated plainly that directors' duties extend to the use of AI. The direction of travel is uniform across jurisdictions: the organization, and through it named humans, answers for the machine.
+AI creates a new and seductive form of accountability laundering. When a human employee makes a bad credit decision, mishandles a customer or breaches a regulation, the chain of responsibility is familiar: the employee, the supervisor, the executive, the board. When an AI system does the same thing, organizations reach instinctively for a fourth party: the model did it, the vendor trained it, the data was biased. The first of these has already been tried and rejected. In *Moffatt v. Air Canada*, 2024 BCCRT 149, the British Columbia Civil Resolution Tribunal, in a small claims decision, dismissed the argument that the company was not responsible for its own chatbot's misstatements. Vietnam's AI Law writes the principle into statute: AI assists humans and humans retain oversight of important decisions. Australian regulators have stated plainly that directors' duties extend to the use of AI. The direction of travel is the same in all three: the organization, and through it named humans, answers for the machine.
 
 Final Liability accepts this reality in advance rather than discovering it in litigation. Before any AI system touches a material outcome, the organization names the human who owns that outcome. Not a committee, not a function, not a role description shared across three executives. A name.
 
@@ -140,7 +140,7 @@ An authorization that exists only as an engineering configuration is invisible t
 
 #### Relationship to the other doctrines
 
-Informed Intent is the transaction-level expression of the other two doctrines. [Slow AI](#slow-ai) says nothing deploys faster than it can be governed; the Informed Intent instrument is the governance artifact that gates deployment. [Final Liability](#final-liability) says a named human owns every outcome; the Informed Intent instrument records which human accepted ownership and on what terms. Together the three doctrines answer the questions every AI incident inquiry asks: who allowed this, what did they allow and could they stop it?
+Informed Intent is the transaction-level expression of the other two doctrines. [Slow AI](#slow-ai) says that AI that cannot be governed, explained and audited is not deployed; the Informed Intent instrument is the governance artifact that gates deployment. [Final Liability](#final-liability) says a named human owns every outcome; the Informed Intent instrument records which human accepted ownership and on what terms. Together the three doctrines answer the questions every AI incident inquiry asks: who allowed this, what did they allow and could they stop it?
 
 #### Board-level application
 

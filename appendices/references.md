@@ -15,6 +15,7 @@ The sources below informed this handbook, are cited in the jurisdiction guides o
 - Digital Omnibus on AI: Commission proposal 19 November 2025; political agreement 7 May 2026; European Parliament endorsement 16 June 2026; Council final approval 29 June 2026; **entered into force 27 July 2026**. Defers Annex III high-risk obligations to 2 December 2027 and Annex I to 2 August 2028. **[opened]** [http://data.europa.eu/eli/reg/2026/1744/oj](http://data.europa.eu/eli/reg/2026/1744/oj) (OJ L, 2026/1744, 24.7.2026). The canonical account note is the [EU AI Act currency note](../05-jurisdictions/eu.md#eu-ai-act-currency-note).
 - European Commission, Code of Practice on marking and labelling AI-generated content (June 2026). **[address]** [https://digital-strategy.ec.europa.eu](https://digital-strategy.ec.europa.eu) (AI Act policy pages; the Code's own page not opened)
 - Regulation (EU) 2016/679 (GDPR), actively enforced against AI processing by data protection authorities. **[address]** [http://data.europa.eu/eli/reg/2016/679/oj](http://data.europa.eu/eli/reg/2016/679/oj)
+- Directive (EU) 2024/2853 of 23 October 2024 on liability for defective products, as corrected by OJ L, 2026/90364, 7 May 2026. **[opened]** [https://eur-lex.europa.eu/eli/dir/2024/2853/eng](https://eur-lex.europa.eu/eli/dir/2024/2853/eng)
 
 ## United States
 
@@ -55,7 +56,7 @@ The sources below informed this handbook, are cited in the jurisdiction guides o
 - Gradient Institute, Risk Analysis Techniques for Governed LLM-based Multi-Agent Systems (2025), on agentic and multi-agent risk. **[address]** [https://www.gradientinstitute.org](https://www.gradientinstitute.org)
 - Published corporate transparency reports on AI adoption and governance, an emerging genre worth benchmarking against; Commonwealth Bank of Australia's Our Approach to Adopting AI (December 2025) is a prominent example. **[address]** [https://www.commbank.com.au](https://www.commbank.com.au)
 - Stanford HAI, *AI Index Report 2026*, Chapter 3, Responsible AI (2026), Figure 3.3.4: organizations' self-rated AI incident response, from the survey the AI Index runs with McKinsey & Company; cited in the [board questions bank](../06-best-practices/board-questions.md), question 7. **[address]** [https://hai.stanford.edu/ai-index/2026-ai-index-report/responsible-ai](https://hai.stanford.edu/ai-index/2026-ai-index-report/responsible-ai) (the chapter read in full on 18 November 2026 (KST))
-- *Moffatt v. Air Canada*, 2024 BCCRT 149 (British Columbia Civil Resolution Tribunal, 14 February 2024), the chatbot misstatement case cited in [Final Liability](../handbook.md#final-liability). **[address]** [https://www.canlii.org](https://www.canlii.org) (2024 BCCRT 149)
+- *Moffatt v. Air Canada*, 2024 BCCRT 149 (British Columbia Civil Resolution Tribunal, 14 February 2024), the chatbot misstatement case cited in [Final Liability](../handbook.md#final-liability). **[opened]** [https://decisions.civilresolutionbc.ca/crt/crtd/en/item/525448/index.do](https://decisions.civilresolutionbc.ca/crt/crtd/en/item/525448/index.do)
 - Author's related work: the Slow AI, Final Liability and Informed Intent doctrines are developed further at substack.com/@redcaps and github.com/rolldabones, including the book in progress, Final Liability Rests with the Human.
 
 ---

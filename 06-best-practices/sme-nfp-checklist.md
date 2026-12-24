@@ -41,7 +41,7 @@ None of this reduces the obligation. Regulators in every jurisdiction covered by
 
 Defer, with a note in the minutes: dedicated AI committees, formal role documentation beyond the named leader, full external assurance engagements, sophisticated monitoring tooling. Existing governance processes can carry AI decisions in small organizations, provided individuals understand their responsibilities.
 
-Never defer: the named accountable human, the inventory of what is in use, the acceptable use boundary on sensitive data, human review of consequential outputs and the ability to switch off anything the organization deploys. These five are the doctrines at minimum viable scale, and they are also, not coincidentally, the elements regulators and courts examine first when a small organization's AI harms someone.
+Never defer: the named accountable human, the inventory of what is in use, the acceptable use boundary on sensitive data, human review of consequential outputs and the ability to switch off anything the organization deploys. These five are the least a small organization needs to apply the doctrines, and they are also, not coincidentally, the elements regulators and courts examine first when a small organization's AI harms someone.
 
 ---
 

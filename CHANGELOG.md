@@ -1,5 +1,16 @@
 # Changelog
 
+## v1.12.0 (24 December 2026)
+
+Minor release, on Michael Paik's rulings of 8, 18 and 22 December 2026 (KST): the revised Product Liability Directive enters the EU guide, and corrections. A further December release, as an exception to one release per repository per month, on his instruction of 24 December 2026 to run the January sweep early.
+
+- **`05-jurisdictions/eu.md`, *Regulatory approach*:** a paragraph on Directive (EU) 2024/2853, read in the consolidated text on EUR-Lex on 8 December 2026. `CURRENCY.md` gains row EU-8, with the ten Member States for which EUR-Lex listed national measures on 24 December 2026, and `appendices/references.md` gains the entry.
+- **What *Moffatt v. Air Canada* decided:** `handbook.md` says that one of the three excuses has been tried and rejected, by a tribunal in a small claims decision, and no longer that courts and regulators have rejected all three. CURRENCY row CA-1 and the reference link to the tribunal's own copy.
+- **`05-jurisdictions/comparison.md`, Council of Europe:** 21 signatories and 3 ratifications (European Union, Bosnia and Herzegovina, Albania), from the Treaty Office chart as at 24 December 2026, in place of 2 Parties. The Convention is still not in force. Row OJ-1 follows.
+- **Doctrine wording:** six lines that described Slow AI as a rule of pace or as reversibility take the canon's forms (`eu.md`, `us.md`, `06-best-practices/board-questions.md`, `handbook.md`, `appendices/companion-works.md`, `06-best-practices/sme-nfp-checklist.md`).
+- **References and counts:** the Vietnam question is question 15 and not Q32; `eu.md` no longer promises a correction already made and counts its subsections rightly; most questions in the bank, not each, are paired with a red flag; the status tag of CURRENCY row AU-2 matches its own dated note; one sentence of `eu.md` is made readable.
+- **README:** the author line follows the website's wording. README, `handbook.md`, `CITATION.cff` and `CURRENCY.md` to v1.12.0. No file is added, removed, renamed or moved.
+
 ## v1.11.4 (19 December 2026)
 
 Patch release, a same-day correction. Four live pages told boards that enforcement of Colorado's automated decision-making regime is stayed. On 18 December 2026 xAI dismissed *X.AI LLC v. Weiser*, the action in which the stay was ordered (ECF No. 31). Whether the stay survives is Unknown, and the guide no longer lets a board rely on it. This also closes the dated watch on US-3 of 18 December 2026.

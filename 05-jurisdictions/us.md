@@ -121,7 +121,7 @@ None of these is law, though each is still cited in policies, board papers and v
 
 ## Doctrine mapping
 
-The US patchwork rewards exactly what the doctrines prescribe: an inventory and named ownership ([Final Liability](../handbook.md#final-liability)) because obligations attach state by state to specific systems; documented, scoped, human-reviewable deployment ([Informed Intent](../handbook.md#informed-intent)) because notices, explanations and human review rights are the common denominator of Colorado, California and Illinois; and reversibility ([Slow AI](../handbook.md#slow-ai)) because in a jurisdiction this volatile, the ability to reconfigure or withdraw a system cheaply is the difference between a legal change and a crisis.
+The US patchwork rewards exactly what the doctrines prescribe: an inventory and named ownership ([Final Liability](../handbook.md#final-liability)) because obligations attach state by state to specific systems; documented, scoped, human-reviewable deployment ([Informed Intent](../handbook.md#informed-intent)) because notices, explanations and human review rights are the common denominator of Colorado, California and Illinois; and an exit that works, the fourth element of the same instrument, because in a jurisdiction this volatile, the ability to reconfigure or withdraw a system cheaply is the difference between a legal change and a crisis.
 
 ---
 
