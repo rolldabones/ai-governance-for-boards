@@ -1,5 +1,15 @@
 # Changelog
 
+## v1.12.1 (26 December 2026)
+
+Patch release, on Michael Paik's rulings of 26 December 2026 (KST): Colorado, a dated watch and one addition. No statement of the law is corrected. A third December release, as an exception to one release per repository per month, on his instruction of 26 December 2026 to run the session planned for 4 January 2027 early.
+
+- **`05-jurisdictions/us.md`, *The stay after 18 December 2026*:** two later docket entries in *X.AI LLC v. Weiser*, read on the CourtListener docket on 26 December 2026: the civil case terminated on 22 December 2026 (ECF No. 32) and a notice of voluntary dismissal by the United States on 23 December 2026 (ECF No. 33). ECF No. 33 itself was not read. Whether the stay has any force is still Unknown, for counsel.
+- **`05-jurisdictions/us.md`, a new paragraph, *The Attorney General's statement on enforcement*:** the cover letter of 11 December 2026, with its two limits. Read on 26 December 2026 from a copy of the letter retrieved on 25 December 2026, not in a browser.
+- **`CURRENCY.md`:** row US-3 follows the docket and its next check is 7 January 2027; rows US-2, US-4 and US-5 record what was read on 26 December 2026 and what was not.
+- **`05-jurisdictions/korea.md`:** the status line records the amendment note of 15 December 2026.
+- README, `handbook.md`, `CITATION.cff` and `CURRENCY.md` to v1.12.1. No file is added, removed, renamed or moved.
+
 ## v1.12.0 (24 December 2026)
 
 Minor release, on Michael Paik's rulings of 8, 18 and 22 December 2026 (KST): the revised Product Liability Directive enters the EU guide, and corrections. A further December release, as an exception to one release per repository per month, on his instruction of 24 December 2026 to run the January sweep early.
