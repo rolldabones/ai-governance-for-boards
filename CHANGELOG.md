@@ -1,5 +1,17 @@
 # Changelog
 
+## v1.12.2 (28 December 2026)
+
+Patch release, on Michael Paik's rulings of 28 December 2026 (KST) after a full read of the twelve repositories that are not archived. Statements of law are corrected. A further December release, on his instruction of the same day. No file is added, removed, renamed or moved.
+
+- **Korea (`05-jurisdictions/korea.md`, `comparison.md`):** an AI business operator is one who provides AI, or products or services using it (Act Article 2(7)). The statements that most deploying corporates are in scope and that "internal corporate tools are not exempt" are struck. Whether an employer's internal use makes it an operator is marked for Korean counsel. The dates in force of the Act and of the Enforcement Decree are stated as amended.
+- **European Union (`eu.md`, `comparison.md`, `appendices/glossary.md`, `handbook.md`):** when a deployer is considered a provider (Article 25(1)); the deployer's duties on risks, serious incidents and notice to people (Article 26(5) and (11)); registration (Article 49); the right to an explanation (Article 86(1)); social scoring (Article 5(1)(c)); the Article 6(3) exception and its limit; Article 50(3); the lower fine cap for small and medium enterprises (Article 99(6)); the Annex III, point 2 exception. Read on 28 December 2026 in the consolidated text of 27 July 2026.
+- **United States (`us.md`, `appendices/references.md`):** SB 53's published framework binds large frontier developers and its transparency report binds frontier developers; New York City's Local Law 144 is of 2021; Utah's duties sit in Title 13, Chapter 77. The passage on the United States' intervention in *X.AI LLC v. Weiser* is in the past tense.
+- **`06-best-practices/global-best-practices.md`:** five years is not a safe global default for retention, because Article 18(1) requires ten of high-risk providers.
+- **`handbook.md`:** the named human does not carry the legal duty, which follows the law; regimes expect, and do not all require, oversight and explanation; the authorization states the care due and an exit held outside the model. Here and in `appendices/companion-works.md`, **Slow AI** is a precondition and not a rule of pace.
+- **`06-best-practices/`:** the never-defer list gains a written approval, as a sixth item. The introductions to the red flags and the board questions no longer say that every entry names a doctrine.
+- **`CURRENCY.md`:** rows EU-1, KR-1, US-2 and US-6 record what was read. README, `handbook.md`, `CITATION.cff` and `CURRENCY.md` to v1.12.2.
+
 ## v1.12.1 (26 December 2026)
 
 Patch release, on Michael Paik's rulings of 26 December 2026 (KST): Colorado, a dated watch and one addition. No statement of the law is corrected. A third December release, as an exception to one release per repository per month, on his instruction of 26 December 2026 to run the session planned for 4 January 2027 early.

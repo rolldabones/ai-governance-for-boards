@@ -22,7 +22,7 @@ No material AI system enters operation without documented approval stating its p
 
 ## 5. Classify by risk, everywhere
 
-Risk-classify every system against the strictest framework the organization faces, and record the classification per jurisdiction in the register. The classifications differ in detail (EU Annex III, Korea's high-impact categories, Vietnam's three tiers, US state consequential-decision definitions) but overlap heavily in substance: employment, credit, healthcare, education, essential services and safety-relevant uses are high-stakes everywhere.
+Risk-classify every system against the strictest framework the organization faces, and record the classification per jurisdiction in the register. The classifications differ in detail (EU Annex III, Korea's high-impact categories, Vietnam's three tiers, US state consequential-decision definitions) but overlap in substance. Treat employment, credit, healthcare, education, essential services and safety-relevant uses as high-stakes everywhere.
 
 ## 6. Keep humans over consequential decisions
 
@@ -46,7 +46,7 @@ An acceptable use policy, sanctioned tools that give staff a compliant alternati
 
 ## 11. Assure, independently and proportionately
 
-Independent verification of control effectiveness, scaled to stakes: full external assurance for high-stakes estates, targeted testing (for example, how sensitive datasets are used inside internal AI systems) for smaller ones, AI on the internal audit plan for everyone. Documentation retained to the longest applicable standard; Korea's five-year retention is a serviceable global default.
+Independent verification of control effectiveness, scaled to stakes: full external assurance for high-stakes estates, targeted testing (for example, how sensitive datasets are used inside internal AI systems) for smaller ones, AI on the internal audit plan for everyone. Documentation retained to the longest applicable standard: five years for Korea's high-impact AI measures, ten years after placing on the market or putting into service for the provider of a high-risk system under the EU AI Act (Article 18(1)).
 
 ## 12. Measure value with the same rigor as risk
 

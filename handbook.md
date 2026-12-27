@@ -4,7 +4,7 @@
 Founder, GRC Solutions Korea
 [www.grcskorea.com](http://www.grcskorea.com)
 
-Version 1.12.1 | 26 December 2026 | License: CC BY-NC-SA 4.0
+Version 1.12.2 | 28 December 2026 | License: CC BY-NC-SA 4.0
 
 *This masthead gives the repository version in which this file last changed; the current repository version is in the [README](README.md).*
 
@@ -42,7 +42,7 @@ This file carries Parts 1 to 4 of the handbook in one place: the three doctrines
 
 Every board now faces the same pressure: competitors are adopting AI, vendors are embedding it into software the organization already licenses, and employees are using it whether or not policy permits. The default posture this pressure produces is speed. Adopt first, govern later. The failure mode is equally predictable: systems in production that no one can explain, inventory or switch off, discovered by the board only when a regulator, journalist or plaintiff finds them first.
 
-Slow AI inverts the default. It does not mean adopting less AI or adopting it later than competitors. It means that the pace of adoption is set by the pace at which the organization can govern what it adopts. Speed is an output of governance capacity, not an input the board sets by ambition.
+Slow AI inverts the default. It does not mean adopting less AI or adopting it later than competitors. It means that nothing is deployed until it can be governed, explained and audited. The board funds governance capacity so that this precondition can be met.
 
 #### The three tests
 
@@ -54,7 +54,7 @@ An AI system passes the Slow AI standard when the organization can answer yes to
 
 #### Why boards should care
 
-The three tests are not aspiration. They are converging into law. The EU AI Act requires logging, technical documentation, human oversight and post-market monitoring for high-risk systems. Korea's AI Framework Act requires AI business operators (인공지능사업자) that provide high-impact AI, or products or services using it, to retain documentary evidence of the Article 34(1) measures for five years (Enforcement Decree Art. 27(2)). Vietnam's AI Law requires risk classification before a system is put into operation and mandates human oversight of important decisions. Australian regulators have told directors their duty of care extends to the adoption, deployment and use of AI. In the US, transparency and documentation duties are accumulating state by state. An organization built to the Slow AI standard is, by construction, most of the way to compliance in every jurisdiction covered in this handbook. An organization built for speed alone must retrofit governance under enforcement pressure, which is the most expensive way to build it.
+The three tests are not aspiration. They are converging into law. The EU AI Act requires logging, technical documentation, human oversight and post-market monitoring for high-risk systems, from 2 December 2027 for Annex III and 2 August 2028 for Annex I. Korea's AI Framework Act requires AI business operators (인공지능사업자) that provide high-impact AI, or products or services using it, to retain documentary evidence of the Article 34(1) measures for five years (Enforcement Decree Art. 27(2)). Vietnam's AI Law requires risk classification before a system is put into operation and mandates human oversight of important decisions. Australian regulators have told directors their duty of care extends to the adoption, deployment and use of AI. In the US, transparency and documentation duties are accumulating state by state. An organization built to the Slow AI standard is, by construction, most of the way to compliance in every jurisdiction covered in this handbook. An organization built for speed alone must retrofit governance under enforcement pressure, which is the most expensive way to build it.
 
 There is also a commercial argument. Reversibility preserves optionality. An organization that can exit a vendor, roll back a model or suspend an agent negotiates from strength, adapts when the technology shifts and avoids the concentration risk of dependence on a single provider it cannot leave. Fast adopters who cannot reverse are not ahead; they are committed.
 
@@ -64,7 +64,7 @@ It is not a moratorium, a preference for legacy technology or an excuse for boar
 
 #### Board-level application
 
-- Set adoption pace explicitly as a function of governance capacity in the AI strategy, and resource governance so capacity is not the binding constraint for long.
+- State the precondition in the AI strategy, and resource governance so that meeting it is not the binding constraint for long.
 - Require the three tests as gating criteria in the approval process for any material AI system, and require re-testing when scope, model or vendor changes.
 - Ask for the failure path in every AI proposal: how is this switched off, what replaces it and what does exit cost?
 - Treat any system that fails the three tests and is already in production as an incident, not an embarrassment. Inventory it, remediate it or retire it.
@@ -103,7 +103,7 @@ Take any output the organization's AI produced last week that mattered: a declin
 
 #### Why "final"
 
-Liability can be shared along the way. Vendors carry contractual liability, insurers carry transferred risk, employees carry conduct obligations. What cannot be shared is the residual: when contracts are exhausted and the vendor points at the deployer and the deployer points at the model, someone still answers to the regulator, the court and the harmed person. Final Liability names that person before the incident, because after the incident is too late to design an accountability structure and too early to survive not having one.
+Liability can be shared along the way. Vendors carry contractual liability, insurers carry transferred risk, employees carry conduct obligations. What cannot be shared is the residual: when contracts are exhausted and the vendor points at the deployer and the deployer points at the model, a named human inside the organization still answers for the outcome. Final Liability names that human before the incident, because after the incident is too late to design an accountability structure and too early to survive not having one. Who is liable in law is decided by the law, the harm and the facts, and it is often the enterprise.
 
 This is also why vendor reliance never dilutes the doctrine. Nearly every organization's AI is built on external providers: foundation models, cloud infrastructure, embedded SaaS features. A vendor can be the source of a risk; it cannot be the owner of the outcome. Boards should oversee vendor due diligence, contractual protections, incident notification and testing rights precisely because none of those transfer final liability. They only manage it.
 
@@ -131,12 +131,12 @@ The traditional control for a human employee with this kind of reach is a delega
 1. **Purpose.** What business outcome the system is deployed to achieve, stated narrowly enough that "the agent pursued the goal in an unintended way" is detectable as a breach of authorization rather than a philosophical surprise.
 2. **Scope of action.** What the system may read, modify and action; which tools and systems it may invoke; what transaction values, data categories and counterparties are within bounds. Access controls should enforce the scope technically, not merely describe it in policy.
 3. **Authority.** The named human granting the authorization, who holds, or names the human who holds, Final Liability for what the system does within scope, and who is answerable for having set the scope too wide. The signature counts only where the authorizer has the knowledge, evidence, authority, time and permission to give it (DOCTRINE.md section 2).
-4. **Human checkpoints.** Which actions proceed autonomously, which require human confirmation and which are prohibited outright. Every jurisdiction guide in this handbook converges on the same statutory expectation: meaningful human oversight with the ability to intervene. Informed Intent specifies where the intervention points are before deployment, not after the first incident.
-5. **Exit.** How the system is suspended immediately, how its recent actions are identified and reversed where reversible, and what operates in its place. Logging and auditability of agent actions are the precondition; an agent whose actions cannot be reconstructed cannot be meaningfully recalled.
+4. **Human checkpoints.** Which actions proceed autonomously, which require human confirmation and which are prohibited outright. The jurisdiction guides in this handbook converge, by statute, existing duty or guidance, on the same expectation: meaningful human oversight with the ability to intervene. Informed Intent specifies where the intervention points are before deployment, not after the first incident. It also states the care due: what is checked, by whom or by what, how deeply and how often, with the reasons.
+5. **Exit.** How the system is suspended immediately, by a control held outside the model, how its recent actions are identified and reversed where reversible, and what operates in its place. Logging and auditability of agent actions are the precondition; an agent whose actions cannot be reconstructed cannot be meaningfully recalled.
 
 #### Why written and why prior
 
-An authorization that exists only as an engineering configuration is invisible to the board, unavailable to the incident response and unpersuasive to the regulator. Writing forces the owner to know what they are authorizing, which is the "informed" in Informed Intent. Prior matters because post-hoc ratification is not governance; it is documentation of a decision the machine already made. Regulators in multiple jurisdictions now expect a documented risk appetite for what tasks agents may perform, access controls limiting what agents can touch and logs of what they did. An Informed Intent instrument satisfies all three in one document.
+An authorization that exists only as an engineering configuration is invisible to the board, unavailable to the incident response and unpersuasive to the regulator. Writing forces the owner to know what they are authorizing, which is the "informed" in Informed Intent. Prior matters because post-hoc ratification is not governance; it is documentation of a decision the machine already made. Regulators in multiple jurisdictions now expect a documented risk appetite for what tasks agents may perform, access controls limiting what agents can touch and logs of what they did. An Informed Intent instrument records the first and specifies the other two in one document. The access controls and the logs still have to be built.
 
 #### Relationship to the other doctrines
 
@@ -305,7 +305,7 @@ The board should articulate a risk appetite specific to AI and see it reflected 
 - **By technology category.** Appetite for analytical AI in back-office optimization can rationally be higher than appetite for agentic AI acting on external parties.
 - **By stakeholder exposure.** Staff-facing applications versus customer-facing applications versus applications touching vulnerable populations.
 - **By decision consequence.** Advisory outputs a human weighs versus automated decisions with legal or similarly significant effect. Most regulatory regimes covered in this handbook draw the sharpest line exactly here.
-- **By reversibility.** Higher appetite where exit is cheap and tested, lower where deployment creates dependence. This is [Slow AI](#slow-ai) expressed in appetite language: the organization accepts more risk where it retains more optionality.
+- **By reversibility.** Higher appetite where exit is cheap and tested, lower where deployment creates dependence. The organization accepts more risk where it retains more optionality.
 
 Alongside appetite, the board should articulate the organization's AI values, typically reflecting commitments to fairness, transparency and accountability, because values fill the space regulation has not yet reached. Boards will repeatedly face uses that are lawful and unwise; the question "we can, but should we?" is a board question, and it should be answered by reference to values set in advance rather than improvised under commercial pressure.
 
@@ -518,7 +518,7 @@ Including usage-based token costs, which scale with adoption and with agentic co
 
 #### Reporting to the board
 
-Value reporting belongs in the standing AI report alongside risk reporting: use cases in flight by phase, metrics against the success criteria set at approval, adoption rates, cost against model including consumption and a kill list. The kill list matters: an organization that has never retired an underperforming AI use case is not measuring, it is accumulating. Sunsetting failed pilots on evidence is the visible proof that the measurement discipline is real, and it is the ROI expression of [Slow AI](#slow-ai): reversibility applies to investments, not only to systems.
+Value reporting belongs in the standing AI report alongside risk reporting: use cases in flight by phase, metrics against the success criteria set at approval, adoption rates, cost against model including consumption and a kill list. The kill list matters: an organization that has never retired an underperforming AI use case is not measuring, it is accumulating. Sunsetting failed pilots on evidence is the visible proof that the measurement discipline is real. Reversibility applies to investments, not only to systems.
 
 #### Board questions for this element
 

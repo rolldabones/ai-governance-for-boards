@@ -1,6 +1,6 @@
 # Governance Red Flags
 
-**Conditions that, if present, indicate the AI governance framework is failing regardless of how the reporting reads. Each flag names the doctrine it breaches and the first remedial step.**
+**Conditions that, if present, indicate the AI governance framework is failing regardless of how the reporting reads. Each flag gives the first remedial step, and most name the doctrine breached.**
 
 Flags 1 to 16 take their subjects, order and four groups from the governance red flags in AICD and the UTS Human Technology Institute, *A Director's Guide to AI Governance*, Version 2 (June 2026), licensed CC BY-NC-SA 4.0, and restate each in the author's words against the three doctrines; flags 17 to 20 are the author's own.
 
@@ -27,7 +27,7 @@ Flags 1 to 16 take their subjects, order and four groups from the governance red
 
 ## Enabler flags
 
-13. **The affected are unknown.** Management cannot say who, inside or outside the organization, its AI deployments affect, or how. Breach: Final Liability; outcomes attach to people the organization has not identified. First step: impact mapping for the five largest deployments, employees first.
+13. **The affected are unknown.** Management cannot say who, inside or outside the organization, its AI deployments affect, or how. Breach: Final Liability; no owner can answer for outcomes that fall on people the organization has not identified. First step: impact mapping for the five largest deployments, employees first.
 14. **The data is unknown.** There is no inventory of the data the AI systems draw on and no measured view of its quality. Breach: Slow AI; what a system was fed cannot be explained. First step: the inventory comes before further AI investment.
 15. **Users untrained.** Staff use AI tools widely with little or no instruction in how those tools fail. First step: training tied to tool access, with completion a prerequisite.
 16. **Infrastructure unexamined.** Nobody can describe the compute, integration and running cost that current and planned AI workloads require, or how that cost scales. First step: management assurance on current and planned workloads, with the non-linear scaling case modeled.
