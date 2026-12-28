@@ -2,7 +2,7 @@
 
 **Questions directors can ask verbatim. Organized by governance element. A director does not need to know the answer; a director needs to recognize a non-answer.**
 
-Element questions for strategy, accountability, controls, culture and value live in [handbook.md](../handbook.md) Parts 3 and 4, under each section's "Board questions for this element"; this bank carries only the questions those sections do not ask, most of them paired with the [red flag](red-flags.md) they detect.
+Element questions for strategy, accountability, controls, culture and value live in [handbook.md](../handbook.md) Parts 3 and 4, under each section's "Board questions for this element"; this bank adds questions those sections do not ask and sharpens two that they do, most of them paired with the [red flag](red-flags.md) they detect.
 
 ## Strategy and appetite
 

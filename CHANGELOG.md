@@ -1,5 +1,16 @@
 # Changelog
 
+## v1.12.3 (28 December 2026)
+
+Patch release, after a second reading of the day's earlier release, on Michael Paik's instruction of 28 December 2026 (KST). Corrections only. A further December release, on the same instruction.
+
+- **Korea (`korea.md`, `comparison.md`):** the Ministry's grace period is of at least one year, counted here from the Act's commencement on 22 January 2026, and the announcement gives no end date; it defers most fact-finding investigations as well as fines. Read on 28 December 2026 in the Ministry's Korean announcement of 21 January 2026 on korea.kr. `CURRENCY.md` row KR-5 records the reading.
+- **California (`us.md`):** SB 53's transparency report is due before or at the time of deployment (Business and Professions Code section 22757.12(c)(1)). Read at leginfo.legislature.ca.gov on 28 December 2026.
+- **`eu.md`:** seven articles were corrected on 28 December, and not eight. **`CURRENCY.md`** row EU-3 no longer says that `eu.md` cites the Code of Practice.
+- **`06-best-practices/board-questions.md`** and **`appendices/references.md`:** one sentence each, so that the question bank and the list of California bills describe themselves correctly.
+- The entry for v1.12.2 below named row US-2 of `CURRENCY.md` in error; it is corrected in place.
+- README, `handbook.md`, `CITATION.cff` and `CURRENCY.md` to v1.12.3.
+
 ## v1.12.2 (28 December 2026)
 
 Patch release, on Michael Paik's rulings of 28 December 2026 (KST) after a full read of the twelve repositories that are not archived. Statements of law are corrected. A further December release, on his instruction of the same day. No file is added, removed, renamed or moved.
@@ -10,7 +21,7 @@ Patch release, on Michael Paik's rulings of 28 December 2026 (KST) after a full 
 - **`06-best-practices/global-best-practices.md`:** five years is not a safe global default for retention, because Article 18(1) requires ten of high-risk providers.
 - **`handbook.md`:** the named human does not carry the legal duty, which follows the law; regimes expect, and do not all require, oversight and explanation; the authorization states the care due and an exit held outside the model. Here and in `appendices/companion-works.md`, **Slow AI** is a precondition and not a rule of pace.
 - **`06-best-practices/`:** the never-defer list gains a written approval, as a sixth item. The introductions to the red flags and the board questions no longer say that every entry names a doctrine.
-- **`CURRENCY.md`:** rows EU-1, KR-1, US-2 and US-6 record what was read. README, `handbook.md`, `CITATION.cff` and `CURRENCY.md` to v1.12.2.
+- **`CURRENCY.md`:** rows EU-1, KR-1 and US-6 record what was read, and row US-3 has a new next check. README, `handbook.md`, `CITATION.cff` and `CURRENCY.md` to v1.12.2.
 
 ## v1.12.1 (26 December 2026)
 
