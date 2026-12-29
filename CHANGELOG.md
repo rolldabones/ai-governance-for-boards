@@ -1,5 +1,13 @@
 # Changelog
 
+## v1.12.6 (29 December 2026)
+
+Patch release, a third same-day correction to statements of law, on Michael Paik's ruling of 29 December 2026 (KST). A further December release, for that reason. No file is added, removed, renamed or moved.
+
+- **Korea (`05-jurisdictions/korea.md`, *Generative AI*):** the sentence that redundant labeling is waived is struck. It has no basis in Article 31 of the Act or Article 23 of the Enforcement Decree. The three exceptions of Decree Article 23(4) take its place.
+- **Colorado, HB 26-1263 (`05-jurisdictions/us.md`; `CURRENCY.md` row US-4; `appendices/references.md`):** the operator duties that carry a date apply from 1 January 2027, and the annual report from 1 July 2027. The sentences on estimating age and on willful disregard carry no date and, on the act's own terms, took effect with it on 12 August 2026.
+- README, `handbook.md`, `CITATION.cff` and `CURRENCY.md` to v1.12.6.
+
 ## v1.12.5 (29 December 2026)
 
 Patch release, a second same-day correction to statements of law, on Michael Paik's ruling of 29 December 2026 (KST). A further December release, for that reason. No file is added, removed, renamed or moved.
