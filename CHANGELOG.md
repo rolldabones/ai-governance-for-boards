@@ -1,5 +1,13 @@
 # Changelog
 
+## v1.12.4 (29 December 2026)
+
+Patch release, a same-day correction to a statement of law, on Michael Paik's ruling of 29 December 2026 (KST). A further December release, for that reason. No file is added, removed, renamed or moved.
+
+- **Vietnam (`05-jurisdictions/vietnam.md`, Board priority 3; `05-jurisdictions/comparison.md`, *Transparency and provenance*):** a dated note in each says that the duty to disclose training data sources is wrong as stated. Neither the Law on Artificial Intelligence (No. 134/2025/QH15) nor Decree 142/2026/NĐ-CP imposes it, and Article 16(4) of the Decree says that training data need not be disclosed unless other law provides otherwise. The note in `vietnam.md` names the three duties that come near it. Both instruments were searched whole in the signed Official Gazette copies on 29 December 2026, and the articles named in the note were read in full.
+- The Vietnam guide and column stay frozen as at 26 November 2026: their text is not changed, and the notes stand beside it. The notes of 17 and 18 December 2026, which called the duty unconfirmed, are kept.
+- **`CURRENCY.md`:** row VN-4 records the reading. README, `handbook.md`, `CITATION.cff` and `CURRENCY.md` to v1.12.4.
+
 ## v1.12.3 (28 December 2026)
 
 Patch release, after a second reading of the day's earlier release, on Michael Paik's instruction of 28 December 2026 (KST). Corrections only. A further December release, on the same instruction.
