@@ -1,5 +1,16 @@
 # Changelog
 
+## v1.12.5 (29 December 2026)
+
+Patch release, a second same-day correction to statements of law, on Michael Paik's ruling of 29 December 2026 (KST). A further December release, for that reason. No file is added, removed, renamed or moved.
+
+- **Korea (`05-jurisdictions/korea.md`, *High-performance (large-scale) AI*; `05-jurisdictions/comparison.md`):** the Ministry's notice on the high-performance duty has issued, as MSIT Notice No. 2026-79 of 17 December 2026, in force the same day. Fine-tuning counts toward cumulative training compute. The notice lists who is to perform the duty: the developer, and an operator whose substantial change to another system brings it within. The Act was not amended, and on 18 December 2026 the Ministry described who bears the duty as unclear, so the point is marked for Korean counsel.
+- **Korea (`korea.md`, *Governance architecture*):** the Presidential Council on National Artificial Intelligence Strategy carries the name given by Act No. 21311, and the research group's proposals of 18 December 2026 are recorded as proposals.
+- **European Union (`05-jurisdictions/eu.md`, *General-purpose AI models*):** Article 53(2) exempts free and open-source models that meet its conditions, and carry no systemic risk, from the documentation duties of Article 53(1)(a) and (b). The guide said "every provider".
+- **California (`05-jurisdictions/us.md`; `comparison.md`):** the AI Transparency Act (SB 942) is stated as SB 1000 amended it from 30 September 2026. The duty to offer a visible disclosure is repealed and there is no minimum number of users.
+- **`CURRENCY.md`:** row KR-3 records the notice. The other rows read on 29 December 2026 follow at the gate of January 2027. **`appendices/references.md`:** the notice, the current Personal Information Protection Act and SB 1000.
+- README, `handbook.md`, `CITATION.cff` and `CURRENCY.md` to v1.12.5.
+
 ## v1.12.4 (29 December 2026)
 
 Patch release, a same-day correction to a statement of law, on Michael Paik's ruling of 29 December 2026 (KST). A further December release, for that reason. No file is added, removed, renamed or moved.
